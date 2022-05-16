@@ -1,4 +1,5 @@
-# Connect
+# How To
+For additional information feel free to reach out to [@Skyler Knecht](twitter.com/skylerknecht)
 
 ## Start The Server
 ```
