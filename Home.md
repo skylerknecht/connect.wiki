@@ -1,3 +1,5 @@
+![](https://imgur.com/dnXq75N)
+
 # How To
 For additional information feel free to reach out to [@Skyler Knecht](twitter.com/skylerknecht)
 
