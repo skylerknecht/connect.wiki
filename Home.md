@@ -8,7 +8,7 @@ Connect is only to be used for legal applications when the explicit permission o
 
 # Feature Overview
 - [x] CLI Client
-- [x] Windows Agents
+- [x] [Windows Agents](https://github.com/skylerknecht/connect/wiki/Windows-Agents)
 - [x] Multi Player
 - [x] HTTP Communication Channel
 - [x] HTTP Agent Generation and Delivery
