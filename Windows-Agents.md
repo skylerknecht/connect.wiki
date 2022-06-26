@@ -1,5 +1,3 @@
-# Windows Agents
-
 ### C# 
 
 The C# Agent features a verbose command set for multiple execution methods 
